@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkerMart - Premium Services & Tools Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-tools"></i>
+                <span>WorkerMart</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#tools" class="nav-link">Tools</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button></li>
+                <li><a href="login.html" class="btn-primary">Login</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Your Trusted Platform for<br><span class="gradient-text">Expert Services & Quality Tools</span></h1>
+            <p class="hero-subtitle">Connect with skilled professionals or rent premium tools at unbeatable prices</p>
+            <div class="hero-search">
+                <input type="text" id="heroSearch" placeholder="Search for workers or tools..." class="search-input">
+                <button class="btn-search"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <strong>5000+</strong>
+                    <span>Workers</span>
+                </div>
+                <div class="stat">
+                    <strong>10000+</strong>
+                    <span>Tools</span>
+                </div>
+                <div class="stat">
+                    <strong>98%</strong>
+                    <span>Satisfied</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Find Expert Workers</h2>
+            <p class="section-subtitle">Choose from a wide range of skilled professionals</p>
+            
+            <div class="services-grid">
+                <div class="service-card" onclick="navigateTo('electrician.html')">
+                    <div class="service-icon electric">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Electricians</h3>
+                    <p>Professional electrical installation and repairs</p>
+                    <span class="service-count">234 available</span>
+                    <button class="btn-secondary">Browse →</button>
+                </div>
+
+                <div class="service-card" onclick="navigateTo('plumber.html')">
+                    <div class="service-icon plumbing">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3>Plumbers</h3>
+                    <p>Expert plumbing solutions for your needs</p>
+                    <span class="service-count">189 available</span>
+                    <button class="btn-secondary">Browse →</button>
+                </div>
+
+                <div class="service-card" onclick="navigateTo('mechanics.html')">
+                    <div class="service-icon mechanic">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Mechanics</h3>
+                    <p>Skilled vehicle maintenance and repair</p>
+                    <span class="service-count">156 available</span>
+                    <button class="btn-secondary">Browse →</button>
+                </div>
+
+                <div class="service-card" onclick="navigateTo('dailyworker.html')">
+                    <div class="service-icon daily">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Daily Wage Workers</h3>
+                    <p>Flexible labor for short-term projects</p>
+                    <span class="service-count">512 available</span>
+                    <button class="btn-secondary">Browse →</button>
+                </div>
+
+                <div class="service-card" onclick="navigateTo('construction.html')">
+                    <div class="service-icon construction">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Construction Experts</h3>
+                    <p>Building and renovation specialists</p>
+                    <span class="service-count">98 available</span>
+                    <button class="btn-secondary">Browse →</button>
+                </div>
+
+                <div class="service-card" onclick="navigateTo('cleaning.html')">
+                    <div class="service-icon cleaning">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <h3>Cleaning Services</h3>
+                    <p>Professional home and office cleaning</p>
+                    <span class="service-count">342 available</span>
+                    <button class="btn-secondary">Browse →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools">
+        <div class="container">
+            <h2 class="section-title">Premium Tools & Equipment</h2>
+            <p class="section-subtitle">Rent quality tools at affordable rates</p>
+            
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <i class="fas fa-drill"></i>
+                    </div>
+                    <h3>Electric Drill</h3>
+                    <p class="tool-price">₹50/day</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.8 (245 reviews)</span>
+                    </div>
+                    <button class="btn-secondary">Rent Now</button>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <i class="fas fa-screwdriver"></i>
+                    </div>
+                    <h3>Professional Screwdriver Set</h3>
+                    <p class="tool-price">₹30/day</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.9 (189 reviews)</span>
+                    </div>
+                    <button class="btn-secondary">Rent Now</button>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Adjustable Wrench Kit</h3>
+                    <p class="tool-price">₹40/day</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.7 (156 reviews)</span>
+                    </div>
+                    <button class="btn-secondary">Rent Now</button>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Digital Multimeter</h3>
+                    <p class="tool-price">₹60/day</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.9 (203 reviews)</span>
+                    </div>
+                    <button class="btn-secondary">Rent Now</button>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Power Hammer</h3>
+                    <p class="tool-price">₹80/day</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.6 (134 reviews)</span>
+                    </div>
+                    <button class="btn-secondary">Rent Now</button>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <i class="fas fa-level"></i>
+                    </div>
+                    <h3>Digital Level & Tape</h3>
+                    <p class="tool-price">₹35/day</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.8 (167 reviews)</span>
+                    </div>
+                    <button class="btn-secondary">Rent Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Browse & Search</h3>
+                    <p>Find workers or tools that match your needs with our advanced search</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Check Profiles & Reviews</h3>
+                    <p>Review ratings, experience, and customer feedback</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Book & Confirm</h3>
+                    <p>Schedule service or rental with instant confirmation</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Pay Securely</h3>
+                    <p>Safe payment options through our secure gateway</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Users Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"WorkerMart helped me find an excellent electrician quickly. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <strong>Rajesh Kumar</strong>
+                        <span>Verified Customer</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Great prices on tool rentals. The platform is easy to use and customer service is responsive."</p>
+                    <div class="testimonial-author">
+                        <strong>Priya Sharma</strong>
+                        <span>Verified Customer</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"As a worker, this platform has helped me get steady projects. Great community!"</p>
+                    <div class="testimonial-author">
+                        <strong>Arun Singh</strong>
+                        <span>Verified Worker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <p>Join thousands of satisfied customers today</p>
+            <button class="btn-primary" onclick="navigateTo('createnewaccount.html')">Create Account Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About WorkerMart</h4>
+                    <p>Your trusted platform for connecting skilled workers and quality tools.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#tools">Tools</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Safety Tips</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WorkerMart. All rights reserved. | Designed with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            themeToggle.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+        });
+
+        // Check saved theme preference
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+            themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        }
+
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Navigation Link Click
+        function navigateTo(page) {
+            window.location.href = page;
+        }
+
+        // Search functionality
+        document.querySelector('.btn-search').addEventListener('click', () => {
+            const searchTerm = document.getElementById('heroSearch').value;
+            if (searchTerm) {
+                window.location.href = `search-results.html?q=${encodeURIComponent(searchTerm)}`;
+            }
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .tool-card, .testimonial-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
